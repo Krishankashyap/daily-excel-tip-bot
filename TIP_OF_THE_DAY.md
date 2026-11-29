@@ -1,14 +1,14 @@
 # Excel Tip of the Day
 
-**Date:** 2026-11-28
+**Date:** 2026-11-29
 
-## VLOOKUP - ID se naam nikalo
+## VLOOKUP - price list se rate nikalo
 
 ```
-=VLOOKUP(A2, $D$2:$F$100, 2, FALSE)
+=VLOOKUP(B2, $H$2:$I$50, 2, FALSE)
 ```
 
-Employee ID daalo, naam apne aap aa jayega. FALSE ka matlab exact ID milni chahiye, warna galat naam aa sakta hai.
+Item code daalo, uska rate price list se aa jayega. Roz ki billing / entry me rate haath se nahi likhna padega.
 
 ---
 Daily Excel Tip Bot — one tip every day, for Data Entry Operator (DEO) practice.
