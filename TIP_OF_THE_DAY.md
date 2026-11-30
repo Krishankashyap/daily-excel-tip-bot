@@ -1,14 +1,14 @@
 # Excel Tip of the Day
 
-**Date:** 2026-11-29
+**Date:** 2026-11-30
 
-## VLOOKUP - price list se rate nikalo
+## XLOOKUP - Advance lookup
 
 ```
-=VLOOKUP(B2, $H$2:$I$50, 2, FALSE)
+=XLOOKUP(A2, D2:D100, F2:F100)
 ```
 
-Item code daalo, uska rate price list se aa jayega. Roz ki billing / entry me rate haath se nahi likhna padega.
+VLOOKUP ka naya, simple version — lookup aur return range alag do. Sirf naye Excel / Microsoft 365 me chalta hai, purane me VLOOKUP hi use karo.
 
 ---
 Daily Excel Tip Bot — one tip every day, for Data Entry Operator (DEO) practice.
