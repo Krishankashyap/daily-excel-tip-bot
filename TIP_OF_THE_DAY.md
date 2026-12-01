@@ -1,14 +1,14 @@
 # Excel Tip of the Day
 
-**Date:** 2026-11-30
+**Date:** 2026-12-01
 
-## XLOOKUP - Advance lookup
+## TRIM + CLEAN - ganda data saaf karo
 
 ```
-=XLOOKUP(A2, D2:D100, F2:F100)
+=TRIM(CLEAN(A2))
 ```
 
-VLOOKUP ka naya, simple version — lookup aur return range alag do. Sirf naye Excel / Microsoft 365 me chalta hai, purane me VLOOKUP hi use karo.
+Customer ke naam me extra space ya chhupi hui galti saaf karta hai. Data entry ke baad saaf data hi aage bhejo.
 
 ---
 Daily Excel Tip Bot — one tip every day, for Data Entry Operator (DEO) practice.
