@@ -1,14 +1,14 @@
 # Excel Tip of the Day
 
-**Date:** 2026-12-01
+**Date:** 2026-12-02
 
-## TRIM + CLEAN - ganda data saaf karo
+## UPPER / PROPER - naam ek jaisa likho
 
 ```
-=TRIM(CLEAN(A2))
+=PROPER(A2)
 ```
 
-Customer ke naam me extra space ya chhupi hui galti saaf karta hai. Data entry ke baad saaf data hi aage bhejo.
+Naam har baar ek style me — 'krishan kashyap' se 'Krishan Kashyap'. Report me naam ek jaise dikhne chahiye.
 
 ---
 Daily Excel Tip Bot — one tip every day, for Data Entry Operator (DEO) practice.
