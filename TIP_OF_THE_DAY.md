@@ -1,14 +1,14 @@
 # Excel Tip of the Day
 
-**Date:** 2026-12-02
+**Date:** 2026-12-03
 
-## UPPER / PROPER - naam ek jaisa likho
+## LEFT / RIGHT - code se hissa nikalo
 
 ```
-=PROPER(A2)
+=LEFT(A2, 4)
 ```
 
-Naam har baar ek style me — 'krishan kashyap' se 'Krishan Kashyap'. Report me naam ek jaise dikhne chahiye.
+Employee code ya mobile number ke shuru ke 4 digit nikalne ho to LEFT, aakhri ke liye RIGHT.
 
 ---
 Daily Excel Tip Bot — one tip every day, for Data Entry Operator (DEO) practice.
