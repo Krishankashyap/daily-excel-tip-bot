@@ -1,14 +1,14 @@
 # Excel Tip of the Day
 
-**Date:** 2026-12-03
+**Date:** 2026-12-04
 
-## LEFT / RIGHT - code se hissa nikalo
+## TEXTJOIN - naam + sheher jodo
 
 ```
-=LEFT(A2, 4)
+=TEXTJOIN(", ", TRUE, A2:B2)
 ```
 
-Employee code ya mobile number ke shuru ke 4 digit nikalne ho to LEFT, aakhri ke liye RIGHT.
+Naam aur sheher ko comma se ek cell me jodo. Address list banane me kaam aata hai.
 
 ---
 Daily Excel Tip Bot — one tip every day, for Data Entry Operator (DEO) practice.
